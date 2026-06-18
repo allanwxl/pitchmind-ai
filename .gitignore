@@ -1,0 +1,117 @@
+# =========================
+# Secrets and local config
+# =========================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+application-local.yml
+application-local.yaml
+application-*.local.yml
+application-*.local.yaml
+**/application-local.yml
+**/application-local.yaml
+**/application-*.local.yml
+**/application-*.local.yaml
+
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.secret
+secrets/
+
+# =========================
+# Database and backups
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+*.mv.db
+*.trace.db
+*.sql.gz
+*.dump
+*.bak
+*.backup
+*.tgz
+*.tar.gz
+backups/
+backup/
+dump/
+dumps/
+data/
+
+# =========================
+# Java / Maven / Spring Boot
+# =========================
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+logs/
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# Node / frontend
+# =========================
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+coverage/
+.npm/
+.pnpm-store/
+
+# =========================
+# IDE and editor files
+# =========================
+.idea/
+**/.idea/
+.vscode/
+**/.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# =========================
+# OS and temp files
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.temp
+*.pid
+*.seed
+
+# =========================
+# Test and tool output
+# =========================
+.pytest_cache/
+.scannerwork/
+reports/
+test-results/
+playwright-report/

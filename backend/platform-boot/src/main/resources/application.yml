@@ -1,0 +1,56 @@
+spring:
+  application:
+    name: football-ai-platform
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+mybatis-plus:
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  configuration:
+    map-underscore-to-camel-case: true
+
+logging:
+  pattern:
+    level: "%5p [traceId:%X{traceId:-}]"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+platform:
+  rate-limit:
+    enabled: true
+    window-seconds: 60
+    rules:
+      - method: POST
+        path: /admin/auth/login
+        limit: 10
+      - method: POST
+        path: /admin/reports/generate
+        limit: 10
+      - method: POST
+        path: /admin/crawler/jobs/*/run
+        limit: 5
+      - method: GET
+        path: /admin/hit-rate/export
+        limit: 3
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui
+    tags-sorter: alpha
+    operations-sorter: alpha
+  packages-to-scan: com.football.platform.admin.interfaces,com.football.platform.api.interfaces
