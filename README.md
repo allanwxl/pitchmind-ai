@@ -196,4 +196,4 @@ rg -n "sk-|AKIA|AIza|api[_-]?key|secret|password|token|jdbc:mysql|redis://" -S .
 
 ## License
 
-开源前请在仓库根目录补充 `LICENSE` 文件，并在这里声明许可证类型，例如 MIT、Apache-2.0 或 GPL-3.0。
+本项目基于 [MIT License](LICENSE) 开源。
